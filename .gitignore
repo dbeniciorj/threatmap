@@ -35,3 +35,5 @@ Thumbs.db
 # Reports
 *.report.md
 *.report.json
+examples/cloudformation/pyraven_splunk-vs-elasticsearch-via-cloudformation_deploy.yaml
+jenkins-data/
